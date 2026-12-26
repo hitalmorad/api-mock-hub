@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-mock-hub
+  servlet:
+    multipart:
+      max-file-size: 50MB
+      max-request-size: 50MB
+
+apimockhub:
+  workspace:
+    path: ${user.home}/api-mock-hub-workspace
+  version: 1.0.0
+
+logging:
+  level:
+    root: INFO
+    com.apimockhub: INFO
